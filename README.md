@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CSMRDA website (frontend prototype)
 
-## Getting Started
+Revamped official website for **Chhatrapati Sambhajinagar Metropolitan Region Development Authority** — Next.js 14, TypeScript, Tailwind, next-intl.
 
-First, run the development server:
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000/mr](http://localhost:3000/mr) (Marathi default) or `/en`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+**If you see a server error** (`vendor-chunks`, “missing required error components”, or HTTP 500): stop all running `next dev` terminals, then:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev:clean
+```
 
-## Learn More
+Run the app from the project root (`CSMRDA_Website`), not the leftover `csmrda-web` folder (that only contains an old `tsconfig.json`).
 
-To learn more about Next.js, take a look at the following resources:
+## Deploy to Netlify
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The site uses Next.js locale middleware, so deploy it through Netlify's Next.js
+runtime rather than uploading `.next` as a static folder. The included
+`netlify.toml` configures the production build and Netlify adapter.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Push this repository to GitHub.
+2. In Netlify, choose **Add new site → Import an existing project** and select
+   the repository.
+3. Keep the build settings from `netlify.toml` (`npm run build`, publish
+   directory `.next`) and deploy. Netlify will provide the demo URL.
 
-## Deploy on Vercel
+You can verify the production build locally with `npm run build`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Scripts
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Command | Purpose |
+| ------- | ------- |
+| `npm run dev` | Development server |
+| `npm run build` | Production static build |
+| `npm run lint` | ESLint |
+| `npm run screenshots` | Playwright captures to `reference/output/` (requires dev server + `playwright`) |
+
+## Content
+
+All mock copy: `src/data/*.ts` (`mr` / `en`). Replace with CMS/API later.
+
+## Docs
+
+- [Design decisions](docs/DESIGN_DECISIONS.md)
+- [Accessibility](docs/ACCESSIBILITY.md)
+- [Compliance checklist](docs/COMPLIANCE_CHECKLIST.md)
