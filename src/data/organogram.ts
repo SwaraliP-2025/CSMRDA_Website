@@ -60,6 +60,6 @@ export const organogramNodes: OrganogramNode[] = [
 ];
 
 export const organogramIntro: LocalizedText = {
-  mr: 'प्राधिकरणाची विभागीय रचना — अधिकृत नियुक्त्या व नावे CSMRDA कडून सत्यापित करणे आवश्यक.',
-  en: 'Departmental structure of the authority — appointments and names to be verified with CSMRDA.',
+  mr: 'CSMRDA ची अधिकृत संघटना रचना खाली पहा किंवा PDF डाउनलोड करा.',
+  en: 'View the official CSMRDA organisation chart below or download the PDF.',
 };

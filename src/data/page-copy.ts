@@ -21,10 +21,10 @@ export const labels = {
   } satisfies LocalizedText,
   mainMenu: { mr: 'मुख्य मेनू', en: 'Main menu' } satisfies LocalizedText,
   organogramCaption: {
-    mr: 'प्राधिकरण संघटना चार्ट — स्क्रीन रीडरसाठी खालील यादी',
-    en: 'Authority organisation chart — list below for screen readers',
+    mr: 'CSMRDA संघटना रचना — PDF चार्ट',
+    en: 'CSMRDA organisation chart — PDF',
   } satisfies LocalizedText,
-  downloadChart: { mr: 'चार्ट प्रिंट करा', en: 'Print chart' } satisfies LocalizedText,
+  downloadChart: { mr: 'संघटना रचना PDF डाउनलोड करा', en: 'Download organisation chart (PDF)' } satisfies LocalizedText,
   alsoAvailableIn: { mr: 'हे पृष्ठ उपलब्ध', en: 'This page is also available in' } satisfies LocalizedText,
   marathi: { mr: 'मराठी', en: 'Marathi' } satisfies LocalizedText,
   english: { mr: 'इंग्रजी', en: 'English' } satisfies LocalizedText,
